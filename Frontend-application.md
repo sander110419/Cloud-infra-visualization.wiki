@@ -2,6 +2,11 @@
 
 Cloud-infra-visualization is a Python-based application that allows you to authenticate to Azure and generate documentation for your Azure resources. This guide will walk you through the various functions of the program.
 
+##GUI
+
+![image](https://github.com/sander110419/Cloud-infra-visualization/assets/13721836/cc4de580-3050-474a-b64f-dd9f91014f86)
+
+
 ## Getting Started
 
 To start using Cloud-infra-visualization, run the `frontend.py` script. This will open the main window of the application.
