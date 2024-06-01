@@ -9,6 +9,7 @@ The program requires certain arguments to run:
 - `--tenant_id`: Your Azure tenant ID.
 - `--client_id`: Your Azure client ID.
 - `--client_secret` or `--certificate_path`: Your Azure client secret or the path to your certificate file.
+- `--use_device_code` or `--interactive_login`: If you want to log in interactively or use a device code.
 - `--subscription_id` (optional): The ID of the subscription you want to visualize. If not provided, all subscriptions will be visualized.
 - `--resource_group` (optional): The name of the resource group you want to visualize. If not provided, all resource groups will be visualized.
 - `--rgtag_key` and `--rgtag_value` (optional): Filter resource groups by this case-sensitive resource group Tag Key and Value.
