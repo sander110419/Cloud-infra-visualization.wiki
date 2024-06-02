@@ -17,6 +17,7 @@ The program requires certain arguments to run:
 - `--output_xlsx` (optional): Output to Excel.
 - `--output_folder` (optional): The folder where the output files will be saved. If not provided, the files will be saved in the current directory.
 - `--output_drawio` (optional): Output to XML for DrawIO.
+- `--output_docx` (optional): Output to DOCX.
 
 To run the program, use the following command:
 
